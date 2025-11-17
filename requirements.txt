@@ -1,0 +1,3 @@
+alpaca-py==0.29.0  # Latest as of Nov 2025
+plyer==0.10.1      # Desktop notifications
+python-dotenv==1.0.1  # Local dev only
